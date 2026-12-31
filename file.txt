@@ -1,0 +1,6 @@
+Student management system
+Adding student registration
+Addinf feature module
+Adding student registration
+Adding feature module
+Adding attendance module
